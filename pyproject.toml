@@ -1,0 +1,11 @@
+[project]
+name = "01-python"
+version = "0.0.1"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["gitpython>=3.1.50", "rich>=15.0.0", "typer>=0.26.8"]
+
+[dependency-groups]
+build = ["pyinstaller>=6.21.0"]
+test = ["pytest>=9.1.1"]

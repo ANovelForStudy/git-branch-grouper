@@ -1,0 +1,16 @@
+default_branches = ["main", "master", "develop"]
+
+[output]
+format = "compact" # compact, sparse
+
+[colors]
+active_marker = "#ff79c6"
+
+[colors.system_groups]
+main = "#50fa7b"
+other = "#f1fa8c"
+
+[colors.user_groups]
+feat = "#8be9fd"
+fix = "#ff5555"
+docs = "#bd93f9"
